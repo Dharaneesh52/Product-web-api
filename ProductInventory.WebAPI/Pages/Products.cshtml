@@ -1,0 +1,178 @@
+﻿@page
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Products</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            padding: 30px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        h3 {
+            margin-top: 30px;
+            color: #444;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+            ul li {
+                padding: 10px;
+                border-bottom: 1px solid #ddd;
+            }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            background-color: #007bff;
+            color: white;
+            cursor: pointer;
+            margin-top: 5px;
+        }
+
+            button:hover {
+                background-color: #0056b3;
+            }
+
+        .delete-btn {
+            background-color: #dc3545;
+        }
+
+            .delete-btn:hover {
+                background-color: #a71d2a;
+            }
+
+        .success {
+            color: green;
+        }
+    </style>
+</head>
+
+<body onload="loadProducts()">
+
+    <div class="container">
+
+        <h2>Products</h2>
+
+        <ul id="productList"></ul>
+
+        <h3>Add New Product</h3>
+        <input id="cname" placeholder="Name" />
+        <input id="cprice" type="number" placeholder="Price" />
+        <button onclick="createProduct()">Add Product</button>
+        <p id="addMsg" class="success"></p>
+
+        <h3>Update Product</h3>
+        <input id="uid" type="number" placeholder="Id" />
+        <input id="uname" placeholder="Name" />
+        <input id="uprice" type="number" placeholder="Price" />
+        <button onclick="updateProduct()">Update</button>
+
+        <h3>Delete Product</h3>
+        <input id="did" type="number" placeholder="Id" />
+        <button class="delete-btn" onclick="deleteProduct()">Delete</button>
+
+    </div>
+
+    <script>
+        function loadProducts() {
+            fetch('/api/products')
+                .then(r => r.json())
+                .then(data => {
+                    let list = document.getElementById('productList');
+                    list.innerHTML = '';
+                    data.forEach(p => {
+                        let li = document.createElement('li');
+                        li.innerText = `${p.id} - ${p.name} - ₹${p.price}`;
+                        list.appendChild(li);
+                    });
+                });
+        }
+
+        function createProduct() {
+            if (!cname.value || !cprice.value) {
+                alert('Enter name and price');
+                return;
+            }
+
+            fetch('/api/products', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    name: cname.value,
+                    price: parseFloat(cprice.value)
+                })
+            }).then(() => {
+                cname.value = '';
+                cprice.value = '';
+                loadProducts();
+            });
+        }
+
+        function updateProduct() {
+            if (!uid.value || !uname.value || !uprice.value) {
+                alert('Enter id, name, price');
+                return;
+            }
+
+            fetch('/api/products', {
+                method: 'PUT',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    id: parseInt(uid.value),
+                    name: uname.value,
+                    price: parseFloat(uprice.value)
+                })
+            }).then(() => {
+                uid.value = '';
+                uname.value = '';
+                uprice.value = '';
+                loadProducts();
+            });
+        }
+
+        function deleteProduct() {
+            if (!did.value) {
+                alert('Enter id');
+                return;
+            }
+
+            fetch(`/api/products/${did.value}`, {
+                method: 'DELETE'
+            }).then(() => {
+                did.value = '';
+                loadProducts();
+            });
+        }
+    </script>
+
+</body>
+</html>

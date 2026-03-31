@@ -1,0 +1,11 @@
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.Domain\bin\Debug\net10.0\ProductInventory.Domain.deps.json
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.Domain\bin\Debug\net10.0\ProductInventory.Domain.dll
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.Domain\bin\Debug\net10.0\ProductInventory.Domain.pdb
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.Domain\obj\Debug\net10.0\ProductInventory.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.Domain\obj\Debug\net10.0\ProductInventory.Domain.AssemblyInfoInputs.cache
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.Domain\obj\Debug\net10.0\ProductInventory.Domain.AssemblyInfo.cs
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.Domain\obj\Debug\net10.0\ProductInventory.Domain.csproj.CoreCompileInputs.cache
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.Domain\obj\Debug\net10.0\ProductInventory.Domain.dll
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.Domain\obj\Debug\net10.0\refint\ProductInventory.Domain.dll
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.Domain\obj\Debug\net10.0\ProductInventory.Domain.pdb
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.Domain\obj\Debug\net10.0\ref\ProductInventory.Domain.dll

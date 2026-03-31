@@ -1,0 +1,26 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="Default" />
+    <BuildType Name="Release" />
+  </Configurations>
+  <Project Path="ProductInventory.DAL/ProductInventory.DAL.csproj">
+    <BuildType Solution="Default|*" Project="Release" />
+    <Build Solution="Default|*" Project="false" />
+  </Project>
+  <Project Path="ProductInventory.Domain/ProductInventory.Domain.csproj">
+    <BuildType Solution="Default|*" Project="Release" />
+    <Build Solution="Default|*" Project="false" />
+  </Project>
+  <Project Path="ProductInventory.Services/ProductInventory.Services.csproj">
+    <BuildType Solution="Default|*" Project="Release" />
+    <Build Solution="Default|*" Project="false" />
+  </Project>
+  <Project Path="ProductInventory.Tests/ProductInventory.Tests.csproj" Id="1e4c81a0-23c5-4326-aabc-f1f42a58b8aa">
+    <BuildType Solution="Default|*" Project="Release" />
+  </Project>
+  <Project Path="ProductInventory.WebAPI/ProductInventory.WebAPI.csproj">
+    <BuildType Solution="Default|*" Project="Release" />
+    <Build Solution="Default|*" Project="false" />
+  </Project>
+</Solution>

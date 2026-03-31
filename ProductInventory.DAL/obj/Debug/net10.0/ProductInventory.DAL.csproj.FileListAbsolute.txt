@@ -1,0 +1,15 @@
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.DAL\bin\Debug\net10.0\ProductInventory.DAL.deps.json
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.DAL\bin\Debug\net10.0\ProductInventory.DAL.dll
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.DAL\bin\Debug\net10.0\ProductInventory.DAL.pdb
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.DAL\bin\Debug\net10.0\ProductInventory.Domain.dll
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.DAL\bin\Debug\net10.0\ProductInventory.Domain.pdb
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.DAL\obj\Debug\net10.0\ProductInventory.DAL.csproj.AssemblyReference.cache
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.DAL\obj\Debug\net10.0\ProductInventory.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.DAL\obj\Debug\net10.0\ProductInventory.DAL.AssemblyInfoInputs.cache
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.DAL\obj\Debug\net10.0\ProductInventory.DAL.AssemblyInfo.cs
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.DAL\obj\Debug\net10.0\ProductInventory.DAL.csproj.CoreCompileInputs.cache
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.DAL\obj\Debug\net10.0\ProductI.FA8D0FBA.Up2Date
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.DAL\obj\Debug\net10.0\ProductInventory.DAL.dll
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.DAL\obj\Debug\net10.0\refint\ProductInventory.DAL.dll
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.DAL\obj\Debug\net10.0\ProductInventory.DAL.pdb
+C:\c#_tutorial\ProductInventory.WebAPI\ProductInventory.DAL\obj\Debug\net10.0\ref\ProductInventory.DAL.dll
